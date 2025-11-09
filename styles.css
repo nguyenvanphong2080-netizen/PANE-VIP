@@ -1,0 +1,135 @@
+body {
+    margin: 0;
+    background: #000;
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Hiệu ứng nền cầu vồng chuyển động */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(120deg,
+        #ff008c,
+        #ffdd00,
+        #00ff6a,
+        #00c8ff,
+        #c400ff,
+        #ff008c);
+    background-size: 500%;
+    animation: rainbowBG 8s linear infinite;
+    z-index: -2;
+    filter: blur(70px);
+    opacity: 0.4;
+}
+@keyframes rainbowBG {
+    0% { background-position: 0%; }
+    100% { background-position: 500%; }
+}
+
+/* Hộp menu */
+.menu-box {
+    width: 260px;
+    background: rgba(0,0,0,0.65);
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow: 0 0 18px rgba(255,255,255,0.3);
+    border: 3px solid transparent;
+    background-clip: padding-box;
+    position: relative;
+}
+
+/* Viền cầu vồng chạy */
+.menu-box::before {
+    content: "";
+    position: absolute;
+    inset: -3px;
+    background: linear-gradient(120deg,
+        #ff008c,
+        #ffdd00,
+        #00ff6a,
+        #00c8ff,
+        #c400ff,
+        #ff008c);
+    background-size: 400%;
+    border-radius: 16px;
+    z-index: -1;
+    animation: borderFlow 4s linear infinite;
+}
+@keyframes borderFlow {
+    0% { background-position: 0%; }
+    100% { background-position: 400%; }
+}
+
+.title {
+    text-align: center;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    text-shadow: 0 0 8px #fff;
+}
+
+/* Hàng công tắc */
+.toggle-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+/* Công tắc */
+.switch {
+    width: 48px;
+    height: 24px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 20px;
+    position: relative;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.switch.active {
+    background: rgba(0,255,120,0.8);
+    box-shadow: 0 0 10px #00ff6a;
+}
+.knob {
+    width: 21px;
+    height: 21px;
+    border-radius: 50%;
+    background: #fff;
+    position: absolute;
+    top: 1.5px;
+    left: 2px;
+    transition: 0.3s;
+}
+.switch.active .knob {
+    left: 24px;
+}
+
+/* Nút */
+.btn-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+button {
+    width: 48%;
+    padding: 10px 0;
+    border: none;
+    border-radius: 10px;
+    background: #00ffbf;
+    color: #000;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 0 10px #00ffbf;
+    transition: 0.3s;
+}
+button:hover {
+    box-shadow: 0 0 22px #00ffbf;
+    transform: scale(1.06);
+}

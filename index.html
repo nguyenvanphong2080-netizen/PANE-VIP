@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HN Vip Menu — Demo UI</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="panel-wrap">
+    <div class="menu-box">
+      <div class="menu-header">
+        <div class="menu-title">HN Vip V13</div>
+        <div class="menu-sub">Menu nhẹ, nhanh</div>
+      </div>
+
+      <div class="toggles">
+        <label class="toggle-row"><span>Xe Chạy Trong Nước</span>
+          <div class="switch" data-key="fun.run_water"><div class="knob"></div></div>
+        </label>
+        <label class="toggle-row"><span>Bay Lên Trời (Khi)</span>
+          <div class="switch" data-key="fun.fly"><div class="knob"></div></div>
+        </label>
+        <label class="toggle-row"><span>Xuyên Bọn Keo</span>
+          <div class="switch" data-key="fun.pierce"><div class="knob"></div></div>
+        </label>
+        <label class="toggle-row"><span>Chạy Trong Nước</span>
+          <div class="switch" data-key="fun.run2"><div class="knob"></div></div>
+        </label>
+        <label class="toggle-row"><span>Hỗ Trợ Mới</span>
+          <div class="switch" data-key="fun.newsupport"><div class="knob"></div></div>
+        </label>
+      </div>
+<label class="toggle-row"><span>Sensitivity Pro</span>
+  <div class="switch" data-key="fun.sensPro"><div class="knob"></div></div>
+</label>
+
+<label class="toggle-row"><span>Bám Đầu</span>
+  <div class="switch" data-key="fun.lockHead"><div class="knob"></div></div>
+</label>
+
+<label class="toggle-row"><span>Không Rung Tâm</span>
+  <div class="switch" data-key="fun.noShake"><div class="knob"></div></div>
+</label>
+
+<label class="toggle-row"><span>Pix Lố Đầu</span>
+  <div class="switch" data-key="fun.pixHead"><div class="knob"></div></div>
+</label>
+
+      <div class="menu-actions">
+        <button id="close-btn" class="btn secondary">ĐÓNG</button>
+        <button id="open-ff-btn" class="btn primary">FF Thường</button>
+      </div>
+
+      <div class="menu-foot">
+        <button id="btn-login" class="link">Đăng nhập</button>
+        <button id="btn-skip" class="link">Bỏ đăng nhập</button>
+        <button id="btn-create" class="link">Tạo tài khoản</button>
+      </div>
+    </div>
+
+    <div class="right-panel">
+      <div class="console">
+        <div class="console-head">Console / Log</div>
+        <div id="log" class="console-body"></div>
+        <div class="console-bottom">
+          <span id="status-count">Active: 0</span>
+          <button id="clear-log" class="mini">Xóa</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modals -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-card">
+      <div class="modal-title" id="modal-title">Tiêu đề</div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-actions" id="modal-actions"></div>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
